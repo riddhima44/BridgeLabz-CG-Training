@@ -109,13 +109,12 @@ def build_sections():
             lines += ["", "### Problem Statements", ""]
             for filename, title, question in questions:
                 safe_summary = html.escape(f"{filename} — {title}")
-                safe_question = html.escape(question)
                 lines += [
                     "<details>",
                     f"<summary>{safe_summary}</summary>",
                     "",
                     FENCE + "text",
-                    safe_question,
+                    question,
                     FENCE,
                     "",
                     "</details>",
