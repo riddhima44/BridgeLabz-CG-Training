@@ -2,18 +2,55 @@ from pathlib import Path
 from datetime import datetime
 import re
 import subprocess
+import html
 
 ROOT = Path(__file__).resolve().parents[1]
 README = ROOT / "README.md"
 START = "<!-- AUTO-GENERATED-START -->"
 END = "<!-- AUTO-GENERATED-END -->"
+FENCE = chr(96) * 3
 
 
 def problem_title(path):
-    name = re.sub(r"^Day\d+-", "", path.stem)
+    name = re.sub(r"^Day\d+-", "", path.stem, flags=re.IGNORECASE)
     name = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", name)
     name = name.replace("_", " ").replace("-", " ")
     return re.sub(r"\s+", " ", name).strip()
+
+
+def extract_question(path):
+    """Read a Question: section from a leading Java block or // comment."""
+    try:
+        source = path.read_text(encoding="utf-8")
+    except (OSError, UnicodeDecodeError):
+        return ""
+
+    source = source.lstrip("\ufeff\n\r\t ")
+    comment = ""
+
+    block = re.match(r"/\*\*?(.*?)\*/", source, flags=re.DOTALL)
+    if block:
+        comment = block.group(1)
+    else:
+        line_comment = re.match(r"(?:(?://).*?(?:\r?\n|$))+", source)
+        if line_comment:
+            comment = line_comment.group(0)
+
+    if not comment:
+        return ""
+
+    cleaned_lines = []
+    for line in comment.splitlines():
+        line = re.sub(r"^\s*\* ?", "", line)
+        line = re.sub(r"^\s*// ?", "", line)
+        cleaned_lines.append(line.rstrip())
+
+    cleaned = "\n".join(cleaned_lines)
+    match = re.search(r"(?im)^\s*Question\s*:\s*(.*)$", cleaned)
+    if not match:
+        return ""
+
+    return cleaned[match.start(1):].strip()
 
 
 def file_date(path):
@@ -58,12 +95,33 @@ def build_sections():
             "| S.No. | File Name | Problem Name |",
             "|:---:|---|---|",
         ]
+        questions = []
         for index, path in enumerate(files, 1):
             relative = path.relative_to(ROOT).as_posix()
             link = relative.replace(" ", "%20")
-            lines.append(
-                f"| {index} | [{path.name}]({link}) | {problem_title(path)} |"
-            )
+            title = problem_title(path)
+            lines.append(f"| {index} | [{path.name}]({link}) | {title} |")
+            question = extract_question(path)
+            if question:
+                questions.append((path.name, title, question))
+
+        if questions:
+            lines += ["", "### Problem Statements", ""]
+            for filename, title, question in questions:
+                safe_summary = html.escape(f"{filename} — {title}")
+                safe_question = html.escape(question)
+                lines += [
+                    "<details>",
+                    f"<summary>{safe_summary}</summary>",
+                    "",
+                    FENCE + "text",
+                    safe_question,
+                    FENCE,
+                    "",
+                    "</details>",
+                    "",
+                ]
+
         lines += ["", f"**Status:** Completed {len(files)} programs.", "", "---", ""]
         sections.extend(lines)
 
