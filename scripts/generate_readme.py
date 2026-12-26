@@ -10,10 +10,10 @@ END = "<!-- AUTO-GENERATED-END -->"
 
 
 def problem_title(path):
-    name = re.sub(r"^Day\\d+-", "", path.stem)
+    name = re.sub(r"^Day\d+-", "", path.stem)
     name = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", name)
     name = name.replace("_", " ").replace("-", " ")
-    return re.sub(r"\\s+", " ", name).strip()
+    return re.sub(r"\s+", " ", name).strip()
 
 
 def file_date(path):
@@ -34,7 +34,7 @@ def build_sections():
     for path in ROOT.rglob("*.java"):
         if any(part in {".git", ".github"} for part in path.parts):
             continue
-        match = re.match(r"Day(\\d+)-", path.stem, re.IGNORECASE)
+        match = re.match(r"Day(\d+)-", path.stem, re.IGNORECASE)
         if not match:
             continue
         day = int(match.group(1))
@@ -67,28 +67,20 @@ def build_sections():
         lines += ["", f"**Status:** Completed {len(files)} programs.", "", "---", ""]
         sections.extend(lines)
 
-    return "\\n".join(sections).rstrip(), len(groups), total
+    return "\n".join(sections).rstrip(), len(groups), total
 
 
 def main():
-    current = README.read_text(encoding="utf-8") if README.exists() else (
-        "# BridgeLabz-CG-Training\\n\\n"
-        "A day-wise record of my Java programming practice during BridgeLabz training.\\n\\n"
-        "## Training Progress\\n\\n"
-        "| Details | Count |\\n|---|:---:|\\n"
-        "| Training Days | 0 |\\n| Programs Completed | 0 |\\n"
-        "| Programming Language | Java |\\n\\n---\\n\\n"
-        f"{START}\\n{END}\\n"
-    )
-
+    current = README.read_text(encoding="utf-8")
     generated, day_count, program_count = build_sections()
+
     current = re.sub(
-        r"(?<=\\| Training Days \\| )\\d+(?= \\|)",
-        str(day_count), current, count=1
+        r"(?m)^(\| Training Days \| )\d+(\s*\|)$",
+        rf"\g<1>{day_count}\g<2>", current, count=1
     )
     current = re.sub(
-        r"(?<=\\| Programs Completed \\| )\\d+(?= \\|)",
-        str(program_count), current, count=1
+        r"(?m)^(\| Programs Completed \| )\d+(\s*\|)$",
+        rf"\g<1>{program_count}\g<2>", current, count=1
     )
 
     if START not in current or END not in current:
@@ -96,7 +88,7 @@ def main():
 
     before, rest = current.split(START, 1)
     _, after = rest.split(END, 1)
-    updated = before + START + "\\n" + generated + "\\n" + END + after
+    updated = before + START + "\n" + generated + "\n" + END + after
     README.write_text(updated, encoding="utf-8")
 
 
