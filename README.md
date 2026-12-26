@@ -70,4 +70,15 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 ## Training Summary
 
-During this training, I practiced Java programming through day-wise problem-solving exercises. I completed **13 programs across 3 training days**, covering input/output, conditional statements, arithmetic calculations, date handling, geometry, billing logic, and other problem-solving concepts. This repository documents my progress and the solutions developed throughout the training.
+During this training, I practiced Java programming through day-wise problem-solving exercises. The summary of my progress is given below.
+
+| Metric | Details |
+|---|---:|
+| Programming Language | Java |
+| Training Days Completed | 3 |
+| Total Programs Completed | 13 |
+| Day 1 Programs | 4 |
+| Day 2 Programs | 4 |
+| Day 3 Programs | 5 |
+
+The exercises covered input/output, conditional statements, arithmetic calculations, date handling, geometry, billing logic, and other problem-solving concepts. This repository documents my progress and the solutions developed throughout the training.
