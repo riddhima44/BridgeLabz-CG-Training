@@ -21,10 +21,10 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 | S.No. | File Name | Problem Name |
 |:---:|---|---|
-| 1 | [Day1-IncomeTax.java](Day1-IncomeTax.java) | Income Tax |
+| 1 | [Day1-ClockAngle.java](Day1-ClockAngle.java) | Clock Angle |
 | 2 | [Day1-FreightCalculator.java](Day1-FreightCalculator.java) | Freight Calculator |
-| 3 | [Day1-NextDayCalculator.java](Day1-NextDayCalculator.java) | Next Day Calculator |
-| 4 | [Day1-ClockAngle.java](Day1-ClockAngle.java) | Clock Angle |
+| 3 | [Day1-IncomeTax.java](Day1-IncomeTax.java) | Income Tax |
+| 4 | [Day1-NextDayCalculator.java](Day1-NextDayCalculator.java) | Next Day Calculator |
 
 **Status:** Completed 4 programs.
 
@@ -38,9 +38,9 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 | S.No. | File Name | Problem Name |
 |:---:|---|---|
-| 1 | [Day2-LoanApproval.java](Day2-LoanApproval.java) | Loan Approval |
-| 2 | [Day2-QuadraticRoots.java](Day2-QuadraticRoots.java) | Quadratic Roots |
-| 3 | [Day2-HotelTariff.java](Day2-HotelTariff.java) | Hotel Tariff |
+| 1 | [Day2-HotelTariff.java](Day2-HotelTariff.java) | Hotel Tariff |
+| 2 | [Day2-LoanApproval.java](Day2-LoanApproval.java) | Loan Approval |
+| 3 | [Day2-QuadraticRoots.java](Day2-QuadraticRoots.java) | Quadratic Roots |
 | 4 | [Day2-RectangleOverlap.java](Day2-RectangleOverlap.java) | Rectangle Overlap |
 
 **Status:** Completed 4 programs.
@@ -55,13 +55,15 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 | S.No. | File Name | Problem Name |
 |:---:|---|---|
-| 1 | [Day3-SmartThermostat.java](Day3-SmartThermostat.java) | Smart Thermostat |
-| 2 | [Day3-AccessRights.java](Day3-AccessRights.java) | Access Rights |
-| 3 | [Day3-UniversityScore.java](Day3-UniversityScore.java) | University Score |
-| 4 | [Day3-WaterBill.java](Day3-WaterBill.java) | Water Bill |
-| 5 | [Day3-ExactChange.java](Day3-ExactChange.java) | Exact Change |
+| 1 | [Day3-AccessRights.java](Day3-AccessRights.java) | Access Rights |
+| 2 | [Day3-ExactChange.java](Day3-ExactChange.java) | Exact Change |
+| 3 | [Day3-SmartThermostat.java](Day3-SmartThermostat.java) | Smart Thermostat |
+| 4 | [Day3-UniversityScore.java](Day3-UniversityScore.java) | University Score |
+| 5 | [Day3-WaterBill.java](Day3-WaterBill.java) | Water Bill |
 
 **Status:** Completed 5 programs.
+
+---
 <!-- AUTO-GENERATED-END -->
 
 ---
