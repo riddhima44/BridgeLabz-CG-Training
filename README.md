@@ -12,6 +12,18 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 ---
 
+## eJet.AI Platform Activities
+
+| Date | Activity |
+|---|---|
+| 24-12-2026 | Practice Session |
+| 26-12-2026 | Review |
+| 28-12-2026 | Review |
+| 29-12-2026 | Practice Session |
+| 31-12-2026 | Review |
+
+---
+
 <!-- AUTO-GENERATED-START -->
 ## Day 1 – Java Programming Practice
 
@@ -66,7 +78,7 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 ## Day 4 – Java Programming Practice
 
-**Date:** 31-12-2026
+**Date:** 22-12-2026
 
 ### Programs Completed
 
@@ -83,7 +95,7 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 ## Day 5 – Java Programming Practice
 
-**Date:** 31-12-2026
+**Date:** 23-12-2026
 
 ### Programs Completed
 
@@ -99,7 +111,7 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 ## Day 6 – Java Programming Practice
 
-**Date:** 31-12-2026
+**Date:** 24-12-2026
 
 ### Programs Completed
 
@@ -116,7 +128,7 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 ## Day 7 – Java Programming Practice
 
-**Date:** 31-12-2026
+**Date:** 26-12-2026
 
 ### Programs Completed
 
@@ -129,6 +141,7 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 **Status:** Completed 3 programs.
 
 ---
+
 <!-- AUTO-GENERATED-END -->
 
 ---
@@ -140,8 +153,8 @@ During this training, I practiced Java programming through day-wise problem-solv
 | Metric | Details |
 |---|---:|
 | Programming Language | Java |
-| Training Days Completed | 3 |
-| Total Programs Completed | 13 |
-| Average Programs Solved per Day | 4.33 |
+| Training Days Completed | 7 |
+| Total Programs Completed | 26 |
+| Average Programs Solved per Day | 3.71 |
 
-The exercises covered input/output, conditional statements, arithmetic calculations, date handling, geometry, billing logic, and other problem-solving concepts. This repository documents my progress and the solutions developed throughout the training.
+The exercises covered input/output, conditional statements, arithmetic calculations, date handling, geometry, billing logic, arrays, matrices, patterns, and other problem-solving concepts. This repository documents my progress and the solutions developed throughout the training.
