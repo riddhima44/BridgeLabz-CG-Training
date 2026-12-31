@@ -7,7 +7,7 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | Details | Count |
 |---|:---:|
 | Training Days | 5 |
-| Programs Completed | 19 |
+| Programs Completed | 20 |
 | Programming Language | Java |
 
 ---
@@ -91,9 +91,10 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 | S.No. | File Name | Problem Name |
 |:---:|---|---|
-| 1 | [Day5-PascalTriangle.java](Day5-PascalTriangle.java) | Pascal Triangle |
+| 1 | [Day5-BestProfit.java](Day5-BestProfit.java) | Best Profit |
+| 2 | [Day5-PascalTriangle.java](Day5-PascalTriangle.java) | Pascal Triangle |
 
-**Status:** Completed 1 programs.
+**Status:** Completed 2 programs.
 
 ---
 <!-- AUTO-GENERATED-END -->
