@@ -6,8 +6,8 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 | Details | Count |
 |---|:---:|
-| Training Days | 4 |
-| Programs Completed | 18 |
+| Training Days | 5 |
+| Programs Completed | 19 |
 | Programming Language | Java |
 
 ---
@@ -80,6 +80,20 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | 5 | [Day4-TrainArrival.java](Day4-TrainArrival.java) | Train Arrival |
 
 **Status:** Completed 5 programs.
+
+---
+
+## Day 5 – Java Programming Practice
+
+**Date:** 31-12-2026
+
+### Programs Completed
+
+| S.No. | File Name | Problem Name |
+|:---:|---|---|
+| 1 | [Day5-PascalTriangle.java](Day5-PascalTriangle.java) | Pascal Triangle |
+
+**Status:** Completed 1 programs.
 
 ---
 <!-- AUTO-GENERATED-END -->
