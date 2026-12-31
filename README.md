@@ -171,5 +171,7 @@ Completed 7 days of Java programming practice, solving 26 problems through struc
 
 **Riddhima Bhatia**
 
+Java Programming | Software Development | Problem Solving
+
 - GitHub: [@riddhima44](https://github.com/riddhima44)
 - Repository: [BridgeLabz-CG-Training](https://github.com/riddhima44/BridgeLabz-CG-Training)
