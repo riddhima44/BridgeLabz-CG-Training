@@ -7,7 +7,7 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | Details | Count |
 |---|:---:|
 | Training Days | 6 |
-| Programs Completed | 23 |
+| Programs Completed | 24 |
 | Programming Language | Java |
 
 ---
@@ -109,8 +109,9 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | S.No. | File Name | Problem Name |
 |:---:|---|---|
 | 1 | [Day6-ConsecutiveSequence.java](Day6-ConsecutiveSequence.java) | Consecutive Sequence |
+| 2 | [Day6-HollowDiamond.java](Day6-HollowDiamond.java) | Hollow Diamond |
 
-**Status:** Completed 1 programs.
+**Status:** Completed 2 programs.
 
 ---
 <!-- AUTO-GENERATED-END -->
