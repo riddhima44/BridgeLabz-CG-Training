@@ -94,9 +94,8 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | 2 | [Day5-PascalTriangle.java](Day5-PascalTriangle.java) | Pascal Triangle |
 | 3 | [Day5-StockProfit.java](Day5-StockProfit.java) | Stock Profit |
 | 4 | [Day5-TrainArrival.java](Day5-TrainArrival.java) | Train Arrival |
-| 5 | [Day5-ZeroMatrix.java](Day5-ZeroMatrix.java) | Zero Matrix |
 
-**Status:** Completed 5 programs.
+**Status:** Completed 4 programs.
 
 ---
 
@@ -112,8 +111,9 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | 2 | [Day6-DepositAudit.java](Day6-DepositAudit.java) | Deposit Audit |
 | 3 | [Day6-HollowDiamond.java](Day6-HollowDiamond.java) | Hollow Diamond |
 | 4 | [Day6-PrimeFactors.java](Day6-PrimeFactors.java) | Prime Factors |
+| 5 | [Day6-ZeroMatrix.java](Day6-ZeroMatrix.java) | Zero Matrix |
 
-**Status:** Completed 4 programs.
+**Status:** Completed 5 programs.
 
 ---
 <!-- AUTO-GENERATED-END -->
