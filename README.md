@@ -6,8 +6,8 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 | Details | Count |
 |---|:---:|
-| Training Days | 3 |
-| Programs Completed | 13 |
+| Training Days | 4 |
+| Programs Completed | 14 |
 | Programming Language | Java |
 
 ---
@@ -62,6 +62,20 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | 5 | [Day3-WaterBill.java](Day3-WaterBill.java) | Water Bill |
 
 **Status:** Completed 5 programs.
+
+---
+
+## Day 4 – Java Programming Practice
+
+**Date:** 31-12-2026
+
+### Programs Completed
+
+| S.No. | File Name | Problem Name |
+|:---:|---|---|
+| 1 | [Day4-TrainArrival.java](Day4-TrainArrival.java) | Train Arrival |
+
+**Status:** Completed 1 programs.
 
 ---
 <!-- AUTO-GENERATED-END -->
