@@ -6,7 +6,7 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 | Details | Count |
 |---|:---:|
-| Training Days | 6 |
+| Training Days | 7 |
 | Programs Completed | 26 |
 | Programming Language | Java |
 
@@ -109,11 +109,24 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 |:---:|---|---|
 | 1 | [Day6-ConsecutiveSequence.java](Day6-ConsecutiveSequence.java) | Consecutive Sequence |
 | 2 | [Day6-DepositAudit.java](Day6-DepositAudit.java) | Deposit Audit |
-| 3 | [Day6-HollowDiamond.java](Day6-HollowDiamond.java) | Hollow Diamond |
-| 4 | [Day6-PrimeFactors.java](Day6-PrimeFactors.java) | Prime Factors |
-| 5 | [Day6-ZeroMatrix.java](Day6-ZeroMatrix.java) | Zero Matrix |
+| 3 | [Day6-PrimeFactors.java](Day6-PrimeFactors.java) | Prime Factors |
+| 4 | [Day6-ZeroMatrix.java](Day6-ZeroMatrix.java) | Zero Matrix |
 
-**Status:** Completed 5 programs.
+**Status:** Completed 4 programs.
+
+---
+
+## Day 7 – Java Programming Practice
+
+**Date:** 31-12-2026
+
+### Programs Completed
+
+| S.No. | File Name | Problem Name |
+|:---:|---|---|
+| 1 | [Day7-HollowDiamond.java](Day7-HollowDiamond.java) | Hollow Diamond |
+
+**Status:** Completed 1 programs.
 
 ---
 <!-- AUTO-GENERATED-END -->
