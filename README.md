@@ -110,9 +110,8 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | 1 | [Day6-ConsecutiveSequence.java](Day6-ConsecutiveSequence.java) | Consecutive Sequence |
 | 2 | [Day6-DepositAudit.java](Day6-DepositAudit.java) | Deposit Audit |
 | 3 | [Day6-PrimeFactors.java](Day6-PrimeFactors.java) | Prime Factors |
-| 4 | [Day6-ZeroMatrix.java](Day6-ZeroMatrix.java) | Zero Matrix |
 
-**Status:** Completed 4 programs.
+**Status:** Completed 3 programs.
 
 ---
 
@@ -125,8 +124,9 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | S.No. | File Name | Problem Name |
 |:---:|---|---|
 | 1 | [Day7-HollowDiamond.java](Day7-HollowDiamond.java) | Hollow Diamond |
+| 2 | [Day7-ZeroMatrix.java](Day7-ZeroMatrix.java) | Zero Matrix |
 
-**Status:** Completed 1 programs.
+**Status:** Completed 2 programs.
 
 ---
 <!-- AUTO-GENERATED-END -->
