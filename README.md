@@ -7,7 +7,7 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | Details | Count |
 |---|:---:|
 | Training Days | 4 |
-| Programs Completed | 15 |
+| Programs Completed | 16 |
 | Programming Language | Java |
 
 ---
@@ -74,9 +74,10 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | S.No. | File Name | Problem Name |
 |:---:|---|---|
 | 1 | [Day4-ParcelPriority.java](Day4-ParcelPriority.java) | Parcel Priority |
-| 2 | [Day4-TrainArrival.java](Day4-TrainArrival.java) | Train Arrival |
+| 2 | [Day4-SpiralMatrix.java](Day4-SpiralMatrix.java) | Spiral Matrix |
+| 3 | [Day4-TrainArrival.java](Day4-TrainArrival.java) | Train Arrival |
 
-**Status:** Completed 2 programs.
+**Status:** Completed 3 programs.
 
 ---
 <!-- AUTO-GENERATED-END -->
