@@ -169,7 +169,7 @@ Completed 7 days of Java programming practice, solving 26 problems through struc
 
 ## Author
 
-**Riddhima Bhatia**
+**EJET Learner.AI**
 
 Java Programming | Software Development | Problem Solving
 
