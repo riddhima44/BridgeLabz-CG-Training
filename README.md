@@ -12,7 +12,7 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 ---
 
-## eJet.AI Platform Activities
+## EJET Learner.AI
 
 | Date | Activity |
 |---|---|
@@ -169,7 +169,7 @@ Completed 7 days of Java programming practice, solving 26 problems through struc
 
 ## Author
 
-**EJET Learner.AI**
+**Riddhima Bhatia**
 
 Java Programming | Software Development | Problem Solving
 
