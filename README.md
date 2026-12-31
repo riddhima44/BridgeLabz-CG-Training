@@ -1,6 +1,15 @@
 # BridgeLabz-CG-Training
 
-A day-wise record of my Java programming practice during BridgeLabz training.
+Welcome to my Java Programming repository, maintained as part of my **Capgemini training journey**.
+
+This repository documents the Java programs and problem-solving exercises completed during the training. It reflects my progress in strengthening Java fundamentals, developing logical thinking, and applying programming concepts to practical problems through consistent hands-on practice.
+
+## 🛠️ Technologies Used
+
+- **Programming Language:** Java
+- **IDE:** Visual Studio Code
+- **Version Control:** Git & GitHub
+
 
 ## Training Progress
 
