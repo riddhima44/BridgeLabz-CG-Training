@@ -77,9 +77,8 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | 2 | [Day4-ParcelPriority.java](Day4-ParcelPriority.java) | Parcel Priority |
 | 3 | [Day4-SaddlePoint.java](Day4-SaddlePoint.java) | Saddle Point |
 | 4 | [Day4-SpiralMatrix.java](Day4-SpiralMatrix.java) | Spiral Matrix |
-| 5 | [Day4-TrainArrival.java](Day4-TrainArrival.java) | Train Arrival |
 
-**Status:** Completed 5 programs.
+**Status:** Completed 4 programs.
 
 ---
 
@@ -94,9 +93,10 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | 1 | [Day5-BestProfit.java](Day5-BestProfit.java) | Best Profit |
 | 2 | [Day5-PascalTriangle.java](Day5-PascalTriangle.java) | Pascal Triangle |
 | 3 | [Day5-StockProfit.java](Day5-StockProfit.java) | Stock Profit |
-| 4 | [Day5-ZeroMatrix.java](Day5-ZeroMatrix.java) | Zero Matrix |
+| 4 | [Day5-TrainArrival.java](Day5-TrainArrival.java) | Train Arrival |
+| 5 | [Day5-ZeroMatrix.java](Day5-ZeroMatrix.java) | Zero Matrix |
 
-**Status:** Completed 4 programs.
+**Status:** Completed 5 programs.
 
 ---
 
