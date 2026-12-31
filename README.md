@@ -59,9 +59,8 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | 2 | [Day3-ExactChange.java](Day3-ExactChange.java) | Exact Change |
 | 3 | [Day3-SmartThermostat.java](Day3-SmartThermostat.java) | Smart Thermostat |
 | 4 | [Day3-UniversityScore.java](Day3-UniversityScore.java) | University Score |
-| 5 | [Day3-WaterBill.java](Day3-WaterBill.java) | Water Bill |
 
-**Status:** Completed 5 programs.
+**Status:** Completed 4 programs.
 
 ---
 
@@ -76,8 +75,9 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 | 1 | [Day4-MatrixRotation.java](Day4-MatrixRotation.java) | Matrix Rotation |
 | 2 | [Day4-ParcelPriority.java](Day4-ParcelPriority.java) | Parcel Priority |
 | 3 | [Day4-SaddlePoint.java](Day4-SaddlePoint.java) | Saddle Point |
+| 4 | [Day4-WaterBill.java](Day4-WaterBill.java) | Water Bill |
 
-**Status:** Completed 3 programs.
+**Status:** Completed 4 programs.
 
 ---
 
