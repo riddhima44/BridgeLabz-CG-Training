@@ -154,6 +154,10 @@ This repository documents the Java programs and problem-solving exercises comple
 | 29-12-2026 | Practice Session |
 | 31-12-2026 | Review |
 
+
+### Power Skills Session – 30-12-2026
+
+A Power Skills session was conducted on 30 December, featuring interactive polls and quizzes focused on **communication skills, presentation skills, and corporate behaviour**. The activities encouraged participation and helped reinforce essential professional and workplace skills.
 ---
 
 ---
