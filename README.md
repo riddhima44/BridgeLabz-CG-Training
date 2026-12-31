@@ -10,7 +10,6 @@ This repository documents the Java programs and problem-solving exercises comple
 - **IDE:** Visual Studio Code
 - **Version Control:** Git & GitHub
 
-
 ## Training Progress
 
 | Details | Count |
@@ -20,16 +19,6 @@ This repository documents the Java programs and problem-solving exercises comple
 | Programming Language | Java |
 
 ---
-
-## EJET Learner.AI
-
-| Date | Activity |
-|---|---|
-| 24-12-2026 | Practice Session |
-| 26-12-2026 | Review |
-| 28-12-2026 | Review |
-| 29-12-2026 | Practice Session |
-| 31-12-2026 | Review |
 
 ---
 
@@ -152,6 +141,20 @@ This repository documents the Java programs and problem-solving exercises comple
 ---
 
 <!-- AUTO-GENERATED-END -->
+
+---
+
+## EJET Learner.AI
+
+| Date | Activity |
+|---|---|
+| 24-12-2026 | Practice Session |
+| 26-12-2026 | Review |
+| 28-12-2026 | Review |
+| 29-12-2026 | Practice Session |
+| 31-12-2026 | Review |
+
+---
 
 ---
 
