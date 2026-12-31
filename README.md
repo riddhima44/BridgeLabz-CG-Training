@@ -6,7 +6,7 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 | Details | Count |
 |---|:---:|
-| Training Days | 6 |
+| Training Days | 5 |
 | Programs Completed | 22 |
 | Programming Language | Java |
 
@@ -93,23 +93,10 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 |:---:|---|---|
 | 1 | [Day5-BestProfit.java](Day5-BestProfit.java) | Best Profit |
 | 2 | [Day5-PascalTriangle.java](Day5-PascalTriangle.java) | Pascal Triangle |
-| 3 | [Day5-ZeroMatrix.java](Day5-ZeroMatrix.java) | Zero Matrix |
+| 3 | [Day5-StockProfit.java](Day5-StockProfit.java) | Stock Profit |
+| 4 | [Day5-ZeroMatrix.java](Day5-ZeroMatrix.java) | Zero Matrix |
 
-**Status:** Completed 3 programs.
-
----
-
-## Day 6 – Java Programming Practice
-
-**Date:** 31-12-2026
-
-### Programs Completed
-
-| S.No. | File Name | Problem Name |
-|:---:|---|---|
-| 1 | [Day6-StockProfit.java](Day6-StockProfit.java) | Stock Profit |
-
-**Status:** Completed 1 programs.
+**Status:** Completed 4 programs.
 
 ---
 <!-- AUTO-GENERATED-END -->
