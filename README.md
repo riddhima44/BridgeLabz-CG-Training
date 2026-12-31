@@ -148,13 +148,28 @@ A day-wise record of my Java programming practice during BridgeLabz training.
 
 ## Training Summary
 
-During this training, I practiced Java programming through day-wise problem-solving exercises. The summary of my progress is given below.
+Completed 7 days of Java programming practice, solving 26 problems through structured exercises and hands-on coding.
 
-| Metric | Details |
-|---|---:|
-| Programming Language | Java |
-| Training Days Completed | 7 |
-| Total Programs Completed | 26 |
-| Average Programs Solved per Day | 3.71 |
+### Topics Covered in Java
 
-The exercises covered input/output, conditional statements, arithmetic calculations, date handling, geometry, billing logic, arrays, matrices, patterns, and other problem-solving concepts. This repository documents my progress and the solutions developed throughout the training.
+- Java basics, variables, data types, and input/output using `Scanner`
+- Operators and conditional statements (`if-else`, nested conditions)
+- Loops and nested loops
+- Arrays and 2D arrays
+- Matrix operations: traversal, spiral order, transpose, and rotation
+- Number patterns and star patterns
+- Number-based problems: prime factorization and consecutive sequences
+- Time calculations and date-related logic
+- Basic problem-solving algorithms, including Kadane's algorithm
+- Greedy approach to stock buy-and-sell profit
+- Loop control statements: `break` and `continue`
+- Logical reasoning and boundary-condition handling
+
+---
+
+## Author
+
+**Riddhima Bhatia**
+
+- GitHub: [@riddhima44](https://github.com/riddhima44)
+- Repository: [BridgeLabz-CG-Training](https://github.com/riddhima44/BridgeLabz-CG-Training)
